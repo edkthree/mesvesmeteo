@@ -1,5 +1,29 @@
+# macOS
 .DS_Store
+
+# Xcode build artifacts
 build/
-*.xcuserdata
 DerivedData/
+*.xcuserdata
 *.xcworkspace/xcuserdata/
+xcuserdata/
+
+# Xcode user state
+*.xcodeproj/project.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+*.xcscmblueprint
+*.xccheckout
+
+# SwiftPM
+.build/
+Package.resolved
+
+# Claude Code
+.claude/
+
+# Secrets (if any)
+.env
+*.p12
+*.mobileprovision
+*.provisionprofile
+AuthKey_*.p8
